@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Monster Mayhem</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Monster Mayhem</h1>
+  <div id="stats">Games: 0 | Wins: 0 | Losses: 0</div>
+  <div id="status">Connecting to game...</div>
+
+  <div id="board-container">
+    <div class="edge-label top">Player 1</div>
+    <div class="edge-label-wrapper">
+      <div class="edge-label left">Player 4</div>
+      <table id="board"></table>
+      <div class="edge-label right">Player 2</div>
+    </div>
+    <div class="edge-label bottom">Player 3</div>
+  </div>
+
+  <div id="controls">
+    <label for="spawnType">Spawn Monster:</label>
+    <select id="spawnType">
+      <option value="vampire">Vampire</option>
+      <option value="werewolf">Werewolf</option>
+      <option value="ghost">Ghost</option>
+    </select>
+    <button id="spawnBtn">Spawn</button>
+    <button id="endTurnBtn">End Turn</button>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
